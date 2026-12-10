@@ -518,3 +518,27 @@
 @keyframes feelingsReveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){.feelings-section{padding:76px 5vw 82px}.feelings-letter{padding:23px 19px}.feelings-letter p{font-size:.96rem}.feelings-open-button{max-width:100%;padding:14px 18px}}
 @media(max-width:650px){.feelings-letter-reveal{animation:none}}
+
+
+/* DREAMY FUTURE — adição delicada, mantendo as seções originais */
+.future-section{position:relative;isolation:isolate;overflow:hidden;padding:clamp(78px,10vw,125px) 6vw;color:#f1efff;background:radial-gradient(ellipse at 50% 0%,#34345e 0%,#1b1d3b 42%,#101225 100%)}
+.future-stars{position:absolute;inset:0;z-index:-1;opacity:.48;pointer-events:none;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 78% 12%,#d8d0ff 99%,transparent),radial-gradient(1.5px 1.5px at 91% 61%,#fff 99%,transparent),radial-gradient(1px 1px at 24% 77%,#c9c4ff 99%,transparent),radial-gradient(1px 1px at 56% 43%,#fff 99%,transparent);background-size:260px 230px}
+.future-inner{max-width:1020px;margin:0 auto;text-align:center}.future-inner>.eyebrow{color:#b9b6e7;letter-spacing:.22em;text-transform:uppercase;font-size:.68rem;font-weight:700}.future-inner h2{margin:14px 0 18px;font:500 clamp(2.6rem,7vw,5rem)/1.08 'Playfair Display',Georgia,serif;color:#fff}.future-inner h2 em{color:#c7c2f0;font-weight:400}.future-intro{max-width:620px;margin:0 auto 42px;color:#c9c8df;line-height:1.85;font-size:.96rem}
+.future-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left}.future-card{min-height:190px;padding:clamp(20px,3vw,29px);border:1px solid #c7c5ed26;border-radius:17px;background:linear-gradient(145deg,#ffffff0d,#ffffff05);box-shadow:0 16px 38px #08091c25;backdrop-filter:blur(8px)}.future-number,.future-note-kicker{color:#aaa8d4;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase}.future-card h3{margin:17px 0 9px;color:#f4f1ff;font:500 clamp(1.15rem,2.5vw,1.45rem)/1.25 'Playfair Display',Georgia,serif}.future-card p{margin:0;color:#c5c4da;font-size:.88rem;line-height:1.8}
+.future-note{max-width:740px;margin:44px auto 0;padding:clamp(24px,5vw,42px);border:1px solid #c7c5ed38;border-radius:20px;background:linear-gradient(145deg,#292b50cc,#1a1c38e8);box-shadow:0 20px 55px #07081755}.future-note h3{margin:13px 0;color:#f5f2ff;font:italic 1.7rem/1.3 'Playfair Display',Georgia,serif}.future-note>p:not(.future-signature){max-width:560px;margin:0 auto;color:#d0cfe3;line-height:1.85}.future-letter-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:25px 0 0}.future-letter-button{padding:10px 14px;border:1px solid #c9c6ed45;border-radius:30px;background:#ffffff08;color:#d8d6ef;font:inherit;font-size:.76rem;cursor:pointer;transition:.2s}.future-letter-button:hover,.future-letter-button.active{border-color:#c6c1f0a8;background:#c6c1f01a;color:#fff}.future-signature{margin:27px 0 0;text-align:right;color:#aaa8d4;font:italic 1rem 'Playfair Display',Georgia,serif}.future-signature span{margin-left:5px;color:#d2cdfa}
+@media(max-width:650px){.future-section{padding:76px 5vw 84px}.future-grid{grid-template-columns:1fr;gap:11px}.future-card{min-height:0}.future-letter-actions{flex-direction:column}.future-letter-button{width:100%}}
+@media(prefers-reduced-motion:reduce){.future-letter-button{transition:none}}
+
+
+/* Navegação e organização em capítulos */
+.topbar{gap:22px}
+nav{gap:clamp(10px,1.55vw,21px);flex-wrap:wrap;justify-content:flex-end;max-width:900px}
+nav a{font-size:.82rem;white-space:nowrap;transition:color .2s ease}
+nav a:focus-visible,.menu-button:focus-visible{outline:2px solid #b9b5ff;outline-offset:4px;border-radius:6px}
+.chapter-divider{width:min(1080px,88%);margin:clamp(42px,6vw,76px) auto 0;padding:18px 0 16px;display:flex;align-items:center;gap:16px;border-top:1px solid #c4c8ff24;color:#e9e8ff}
+.chapter-divider-number{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border:1px solid #b9b5ff55;border-radius:50%;color:#c9c5ff;font:500 .72rem 'DM Sans',sans-serif;letter-spacing:.08em}
+.chapter-divider-copy{min-width:0}
+.chapter-divider-title{margin:0;color:#f0edff;font:500 clamp(1.05rem,2vw,1.35rem) 'Playfair Display',serif;letter-spacing:.01em}
+.chapter-divider-description{margin:2px 0 0;color:#a9abc9;font-size:.78rem;letter-spacing:.025em}
+@media(max-width:900px){nav{gap:10px 14px}nav a{font-size:.78rem}}
+@media(max-width:760px){.topbar{gap:12px}.chapter-divider{width:calc(100% - 40px);margin-top:34px;padding-top:15px;gap:12px}.chapter-divider-number{width:32px;height:32px;flex-basis:32px;font-size:.66rem}.chapter-divider-description{font-size:.72rem;line-height:1.45}nav{max-height:calc(100vh - 64px);overflow:auto}}

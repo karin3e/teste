@@ -479,3 +479,24 @@ if (openFinalChapter) {
   openButton.addEventListener("click", () => setLetterOpen(letter.hidden));
   closeButton.addEventListener("click", () => setLetterOpen(false));
 })();
+
+
+// CARTAS PARA O FUTURO — textos curtos que mudam sem pressa.
+(() => {
+  const title = $("futureLetterTitle");
+  const text = $("futureLetterText");
+  const buttons = document.querySelectorAll("[data-future-letter]");
+  if (!title || !text || !buttons.length) return;
+  const letters = [
+    { title: "Uma carta para daqui a 6 meses", text: "Oi, nós duas do futuro. Espero que tenham colecionado momentos simples: conversas demoradas, risadas inesperadas e dias tranquilos. Seis meses podem trazer tanta coisa. Que a gente continue se tratando com cuidado e sinceridade." },
+    { title: "Uma carta para daqui a 1 ano", text: "Se estamos lendo isso, já passou mais um ano de vida. Espero que tenhamos aprendido, crescido e criado lembranças bonitas. Que ainda exista espaço para surpreender uma à outra e para comemorar até as pequenas conquistas." },
+    { title: "Uma carta para ler juntinhas", text: "Não importa exatamente onde estamos ou quantos planos mudaram. Quero que a gente lembre de olhar uma para a outra com carinho, conversar com honestidade e aproveitar o que existe agora. O futuro não precisa estar todo escrito para ser especial." }
+  ];
+  buttons.forEach(button => button.addEventListener("click", () => {
+    const letter = letters[Number(button.dataset.futureLetter)];
+    if (!letter) return;
+    title.textContent = letter.title;
+    text.textContent = letter.text;
+    buttons.forEach(item => item.classList.toggle("active", item === button));
+  }));
+})();
